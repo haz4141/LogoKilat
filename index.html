@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LogoKilat - Jana logo profesional untuk perniagaan anda.">
+    <title>LogoKilat - Logo Profesional Dalam 60 Saat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">⚡ Logo<span>Kilat</span></a>
+            <div class="nav-links">
+                <a href="#how">Cara Guna</a>
+                <a href="#pricing">Harga</a>
+                <a href="#generator" class="btn btn-primary">Cipta Logo</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <span class="badge">⚡ Jana Logo Dalam 60 Saat</span>
+            <h1>Logo <span class="gradient-text">Profesional</span><br>Untuk Perniagaan Anda</h1>
+            <p class="subtitle">Tidak perlu kemahiran design. Pilih ikon, warna, dan dapatkan logo profesional.</p>
+            <div class="hero-cta">
+                <a href="#generator" class="btn btn-primary btn-large">Cipta Logo Sekarang</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="num">RM29</span><span>Sahaja</span></div>
+                <div class="stat"><span class="num">60sec</span><span>Siap</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="how">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">CARA GUNA</span>
+                <h2>3 Langkah Mudah</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-num">1</div>
+                    <h3>Masukkan Maklumat</h3>
+                    <p>Taipkan nama perniagaan anda.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">2</div>
+                    <h3>Pilih Gaya</h3>
+                    <p>Pilih ikon dan warna.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-num">3</div>
+                    <h3>Muat Turun</h3>
+                    <p>Dapatkan logo PNG & SVG.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="generator" class="generator">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">CIPTA LOGO</span>
+                <h2>Reka Logo Anda</h2>
+            </div>
+            <div class="generator-container">
+                <div class="generator-form">
+                    <form id="logoForm">
+                        <div class="form-section">
+                            <h3><span class="num">1</span> Nama Perniagaan</h3>
+                            <div class="form-group">
+                                <label>Nama Perniagaan</label>
+                                <input type="text" name="business_name" id="businessName" required
+                                    placeholder="Contoh: Kedai Makan Ali" maxlength="30">
+                            </div>
+                            <div class="form-group">
+                                <label>Tagline (pilihan)</label>
+                                <input type="text" name="tagline" id="tagline" placeholder="Contoh: Sedap & Murah"
+                                    maxlength="40">
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3><span class="num">2</span> Pilih Ikon</h3>
+                            <div class="icons-grid" id="iconsGrid">
+                                <div class="icon-option active" data-icon="🍽️">🍽️</div>
+                                <div class="icon-option" data-icon="☕">☕</div>
+                                <div class="icon-option" data-icon="🍜">🍜</div>
+                                <div class="icon-option" data-icon="🛒">🛒</div>
+                                <div class="icon-option" data-icon="🏪">🏪</div>
+                                <div class="icon-option" data-icon="💻">💻</div>
+                                <div class="icon-option" data-icon="📱">📱</div>
+                                <div class="icon-option" data-icon="🎨">🎨</div>
+                                <div class="icon-option" data-icon="✂️">✂️</div>
+                                <div class="icon-option" data-icon="💪">💪</div>
+                                <div class="icon-option" data-icon="📚">📚</div>
+                                <div class="icon-option" data-icon="🔧">🔧</div>
+                                <div class="icon-option" data-icon="🚗">🚗</div>
+                                <div class="icon-option" data-icon="⭐">⭐</div>
+                                <div class="icon-option" data-icon="💎">💎</div>
+                                <div class="icon-option" data-icon="🏠">🏠</div>
+                            </div>
+                            <input type="hidden" name="icon" id="selectedIcon" value="🍽️">
+                        </div>
+
+                        <div class="form-section">
+                            <h3><span class="num">3</span> Warna & Gaya</h3>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label>Warna Utama</label>
+                                    <div class="color-picker">
+                                        <input type="color" name="primary_color" id="primaryColor" value="#8b5cf6">
+                                        <span id="colorHex">#8b5cf6</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Gaya Fon</label>
+                                <div class="font-options" id="fontOptions">
+                                    <div class="font-option active" data-font="modern">Moden</div>
+                                    <div class="font-option" data-font="elegant">Elegan</div>
+                                    <div class="font-option" data-font="bold">Bold</div>
+                                </div>
+                                <input type="hidden" name="font_style" id="selectedFont" value="modern">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="generator-preview">
+                    <div class="preview-header">
+                        <h4>Pratonton Logo</h4>
+                        <button type="button" id="refreshBtn" class="btn btn-small">🔄</button>
+                    </div>
+                    <div class="preview-container" id="previewContainer">
+                        <div id="logoPreview" class="logo-preview">
+                            <div class="logo-icon">🍽️</div>
+                            <div class="logo-text">
+                                <div class="logo-name">Nama Bisnes</div>
+                                <div class="logo-tagline">Tagline</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="preview-variants">
+                        <h5>Variasi:</h5>
+                        <div class="variants-grid">
+                            <div class="variant light" id="variantLight"></div>
+                            <div class="variant dark" id="variantDark"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">HARGA</span>
+                <h2>Harga Berpatutan</h2>
+            </div>
+            <div class="pricing-card">
+                <div class="price-tag">
+                    <span class="currency">RM</span>
+                    <span class="amount">29</span>
+                    <span class="period">sekali bayar</span>
+                </div>
+                <h3>Pakej Logo Lengkap</h3>
+                <ul class="features-list">
+                    <li>✓ Logo PNG (HD)</li>
+                    <li>✓ Logo SVG (Vektor)</li>
+                    <li>✓ Variasi warna</li>
+                    <li>✓ Hak milik penuh</li>
+                </ul>
+                <!-- TOYYIBPAY: Replace YOUR_TOYYIBPAY_LINK with your actual ToyyibPay payment link -->
+                <a href="YOUR_TOYYIBPAY_LINK" id="payButton" class="btn btn-primary btn-large btn-full"
+                    onclick="saveLogoData()">
+                    Beli Logo Sekarang
+                </a>
+                <p class="note">💳 Pembayaran selamat via ToyyibPay</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 LogoKilat. Hak cipta terpelihara.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
